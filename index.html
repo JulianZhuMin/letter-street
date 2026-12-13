@@ -6,7 +6,7 @@
 <title>Happy Alphabet 快樂字母</title>
 <meta name="description" content="快樂字母 Happy Alphabet：俾兩至四歲小朋友玩嘅廣東話認英文字母遊戲（A–Z）。A Cantonese ABC game for toddlers.">
 <meta name="theme-color" content="#7BC67E">
-<meta name="app-version" content="1s">
+<meta name="app-version" content="1t">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -63,6 +63,8 @@
   .overlay button { font-size: 18px; font-weight: 800; border: 0; border-radius: 14px; padding: 12px 18px; min-height: 52px; cursor: pointer; touch-action: manipulation; }
   #again-yes { background: #b84410; color: #fff; }
   #again-no { background: #e9ecef; color: #1d1d1f; }
+  #backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
+  #backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
   .en-line { display: block; font-size: .8em; font-weight: 600; letter-spacing: 0; color: #6a5a50; margin-top: .1em; }
   .big-btn .en-line { color: #fff; font-size: .45em; letter-spacing: .05em; font-weight: 700; }
   .mid-btn .en-line { font-size: .55em; }
@@ -211,6 +213,7 @@
     <h1 id="title" class="app-name"><span class="zh">快樂字母</span><span class="en" lang="en">Happy Alphabet</span></h1>
     <p class="sub">同小朋友一齊認英文字母 A–Z<span class="en-line" lang="en">Learn letters A–Z together with your child</span></p>
     <button id="startBtn" class="big-btn" type="button" aria-label="開始玩 Start">開始<span class="en-line" lang="en" aria-hidden="true">Start</span></button>
+    <a id="backHub" href="https://julianzhumin.github.io/AstraGarten/">返回星星學樂園</a>
     <p class="note" id="voiceNote"></p>
     <p class="note">聽到邊個字母就撳邊個字母公仔！分成六組，全部做完會大慶祝。<span class="en-line" lang="en">Tap the letter mascot you hear! Six groups — a big celebration when all 26 are done.</span></p>
     <p class="note">打橫部機，會更好玩！<span class="en-line" lang="en">Turn the phone sideways — it's more fun!</span></p>
@@ -265,7 +268,7 @@
 (function () {
   'use strict';
   var APP_NAME = { zh: '快樂字母', en: 'Happy Alphabet' };
-  var APP_VERSION = '1s';
+  var APP_VERSION = '1t';
   var MEM_KEY = 'letterStreetMemory_v1';
   var BUZZER_MS = 550;
   var MAX_TRIES = 2;
